@@ -1,0 +1,38 @@
+{
+  "short_name": "Ankit Jangid",
+  "name": "Ankit Jangid - Full Stack Developer Portfolio",
+  "description": "Professional portfolio of Ankit Jangid, Full Stack Developer specializing in React, Node.js, and cloud solutions.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6366f1",
+  "background_color": "#f8faff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["productivity", "business", "developer tools"],
+  "author": "Ankit Jangid",
+  "homepage_url": "https://ankit-jangid-portfolio.netlify.app"
+}

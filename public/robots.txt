@@ -1,0 +1,22 @@
+# Ankit Jangid Portfolio - Robots.txt
+# https://ankit-jangid-portfolio.netlify.app
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ankit-jangid-portfolio.netlify.app/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow admin areas
+Disallow: /admin-dashboard/
+Disallow: /admin/
+
+# Allow all other content
+Allow: /about/
+Allow: /projects/
+Allow: /blog/
+Allow: /resume/
+Allow: /contact/
